@@ -83,7 +83,7 @@ function reStyleDesc(x, pctTop, pctLeft) {
         img.style.marginBottom = 0.0130 * (height) + 'px';
     }
 }
-// style icons at given %'s
+// style icons at given %'s (top, left)
 function reStyleIcons() {
     reStyleIcon('basketball', .151, .602);
     reStyleIcon('win', .377, .502);
@@ -91,6 +91,7 @@ function reStyleIcons() {
     reStyleIcon('building', .314, .588);
     reStyleIcon('resume', .615, .538);
     reStyleIcon('cdj', .675, .523);
+    reStyleIcon('hof', .684, .496);
     reStyleIcon('computer', .55, .60);
     reStyleIcon('book', .32, .605);
     reStyleIcon('calendar', .28, .465);
